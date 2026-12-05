@@ -5,55 +5,47 @@ public:
         int n = nums.size();
 
         int start = 0;
-        int end = n-1;
+        int end = n - 1;
 
         int first = -1;
         int second = -1;
 
-        // Find first occurrence
-        while(start <= end)
-        {
+        // first find out first occurrence
+        while (start <= end) {
             int mid = start + (end - start) / 2;
 
-            if(nums[mid] == target)
-            {
+            if (nums[mid] == target) {
                 first = mid;
                 end = mid - 1;
             }
 
-            else if(nums[mid] > target)
-            {
+            else if (nums[mid] > target) {
                 end = mid - 1;
             }
 
-            else
-            {
+            else {
                 start = mid + 1;
             }
         }
 
         // Reset start and end
         start = 0;
-        end = n-1;
+        end = n - 1;
 
-        // Find last occurrence
-        while(start <= end)
-        {
+        // then find last occurrence
+        while (start <= end) {
             int mid = start + (end - start) / 2;
 
-            if(nums[mid] == target)
-            {
+            if (nums[mid] == target) {
                 second = mid;
                 start = mid + 1;
             }
 
-            else if(nums[mid] > target)
-            {
+            else if (nums[mid] > target) {
                 end = mid - 1;
             }
 
-            else
-            {
+            else {
                 start = mid + 1;
             }
         }
