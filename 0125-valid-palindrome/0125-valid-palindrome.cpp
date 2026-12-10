@@ -3,39 +3,30 @@ public:
     bool isPalindrome(string s) {
 
         int i = 0;
-
-        while (i < s.length()) {
-
-            if (s[i] >= 'A' && s[i] <= 'Z') {
-                s[i] = s[i] - 'A' + 'a';
-                i++;
-            }
-
-            else if (s[i] == ' ') {
-                s.erase(i, 1);
-            }
-
-            else if (!isalnum(s[i])) {
-                s.erase(i, 1);
-            }
-
-            else {
-                i++;
-            }
-        }
-
-        int index = 0;
         int j = s.length() - 1;
 
-        while (index <= j) {
-            if (s[index] == s[j]) {
-                index++;
+        while(i < j)
+        {
+            // Here we are skipping inavlid characters like : , from left side
+            while(i < j && !isalnum(s[i]))
+            {
+                i++;
+            }
+
+            // Here we are skipping inavlid characters like : , from right side
+            while(i < j && !isalnum(s[j]))
+            {
                 j--;
             }
 
-            else {
+            // now we are comapring charcaters after converting all into lowecase
+            if(tolower(s[i]) != tolower(s[j]))
+            {
                 return false;
             }
+
+            i++;
+            j--;
         }
 
         return true;
