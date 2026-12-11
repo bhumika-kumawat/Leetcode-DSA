@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/bhumika-kumawat/Leetcode-DSA/tree/master/0054-spiral-matrix) |
 | [0832-flipping-an-image](https://github.com/bhumika-kumawat/Leetcode-DSA/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/bhumika-kumawat/Leetcode-DSA/tree/master/0867-transpose-matrix) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/bhumika-kumawat/Leetcode-DSA/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/bhumika-kumawat/Leetcode-DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Math
 |  |
@@ -173,9 +174,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/bhumika-kumawat/Leetcode-DSA/tree/master/0344-reverse-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/bhumika-kumawat/Leetcode-DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/bhumika-kumawat/Leetcode-DSA/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/bhumika-kumawat/Leetcode-DSA/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Stack
 |  |
 | ------- |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/bhumika-kumawat/Leetcode-DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/bhumika-kumawat/Leetcode-DSA/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/bhumika-kumawat/Leetcode-DSA/tree/master/1910-remove-all-occurrences-of-a-substring) |
 <!---LeetCode Topics End-->
