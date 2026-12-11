@@ -2,20 +2,30 @@ class Solution {
 public:
     string removeDuplicates(string s) {
 
+        stack<char> st;
         int size = s.length();
-        string ans = "";
         int i = 0;
 
         while (i < size) {
             char ch = s[i];
-            if (ans.length() > 0 && ch == ans[ans.length() - 1]) {
-                ans.pop_back();
+
+            if (!st.empty() && ch == st.top()) {
+                st.pop();
             } else {
-                ans.push_back(ch);
+                st.push(ch);
             }
 
             i++;
         }
+
+        string ans = "";
+
+        while (!st.empty()) {
+            ans.push_back(st.top());
+            st.pop();
+        }
+
+        reverse(ans.begin(), ans.end());
 
         return ans;
     }
