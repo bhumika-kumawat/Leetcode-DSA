@@ -3,18 +3,14 @@ public:
     string removeDuplicates(string s) {
 
         int size = s.length();
-        string ans ="";
+        string ans = "";
         int i = 0;
 
-        while( i < size)
-        {
+        while (i < size) {
             char ch = s[i];
-            if(ans.length() > 0 && ch == ans [ans.length() -1])
-            {
+            if (ans.length() > 0 && ch == ans[ans.length() - 1]) {
                 ans.pop_back();
-            }
-            else 
-            {
+            } else {
                 ans.push_back(ch);
             }
 
@@ -22,7 +18,5 @@ public:
         }
 
         return ans;
-        
     }
 };
-
