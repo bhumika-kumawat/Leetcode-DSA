@@ -1,36 +1,37 @@
-
 class Solution {
 public:
     string decodeMessage(string key, string message) {
 
-        char decoded[256] = {0};
-        char start = 'a';
+        unordered_map <char , char> mp;
+        char start  = 'a';
 
-        // Step 1: Create a mapping
-        for (auto ch : key)
+
+        for(auto ch : key)
         {
-            if (ch != ' ' && decoded[ch] == 0)
+            if(ch != ' ' && mp.find(ch) == mp.end())
             {
-                decoded[ch] = start;
-                start++;
+                mp[ch] = start;
+                start ++;
             }
+
         }
 
-        // Step 2: Use that mapping in the message
         string ans;
 
-        for (auto ch : message)
+        for(auto ch : message )
         {
-            if (ch == ' ')
+            if(ch == ' ')
             {
                 ans += ' ';
             }
-            else
+
+            else 
             {
-                ans += decoded[ch];
+                ans += mp [ch];
             }
         }
 
         return ans;
+        
     }
 };
