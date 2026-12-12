@@ -2,36 +2,31 @@ class Solution {
 public:
     string decodeMessage(string key, string message) {
 
-        unordered_map <char , char> mp;
-        char start  = 'a';
+        unordered_map<char, char> mp;
+        char start = 'a';
 
-
-        for(auto ch : key)
-        {
-            if(ch != ' ' && mp.find(ch) == mp.end())
-            {
+        // Step 1 : Creating a Mapping
+        for (auto ch : key) {
+            if (ch != ' ' && mp.find(ch) == mp.end()) {
                 mp[ch] = start;
-                start ++;
+                start++;
             }
-
         }
 
         string ans;
 
-        for(auto ch : message )
-        {
-            if(ch == ' ')
-            {
+        // Step 2 :  Here we will use Mapping to decode the message
+
+        for (auto ch : message) {
+            if (ch == ' ') {
                 ans += ' ';
             }
 
-            else 
-            {
-                ans += mp [ch];
+            else {
+                ans += mp[ch];
             }
         }
 
         return ans;
-        
     }
 };
