@@ -17,7 +17,6 @@ public:
               else 
               {
                    countOnes = 0;
-                   maxOnes = max (maxOnes , countOnes);
               }
         }
 
