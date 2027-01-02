@@ -3,24 +3,25 @@ public:
     int findMaxConsecutiveOnes(vector<int>& nums) {
 
         int n = nums.size();
-        int maxiOnes = 0;
-        int count = 0;
+        int countOnes = 0;
+        int maxOnes = 0;
 
-        for(int i= 0; i<n; i++)
+        for(int i = 0; i<n; i++)
         {
-            if(nums[i] == 1)
-            {
-                count++;
-                maxiOnes = max ( count , maxiOnes);
-            }
+              if(nums[i] == 1)
+              {
+                  countOnes++;
+                  maxOnes = max (maxOnes , countOnes);
+              }
 
-            else 
-            {
-                count = 0;
-            }
+              else 
+              {
+                   countOnes = 0;
+                   maxOnes = max (maxOnes , countOnes);
+              }
         }
 
-        return maxiOnes;
-
+        return maxOnes;
+        
     }
 };
